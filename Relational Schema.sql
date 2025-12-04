@@ -33,6 +33,7 @@ CREATE TABLE Model (
 CREATE TABLE Options (
     option_ID    NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     color        VARCHAR2(30),
+    transmission VARCHAR2(30)
     engine_type  VARCHAR2(50)
 );
 
@@ -119,4 +120,5 @@ CREATE TABLE Owns (
         FOREIGN KEY (customer_id)
         REFERENCES Customer(customer_id)
 );
+
 

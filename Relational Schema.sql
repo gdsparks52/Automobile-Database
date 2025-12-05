@@ -14,9 +14,10 @@ DROP TABLE Dealer         CASCADE CONSTRAINTS PURGE;
 -- BRANDS
 CREATE TABLE Brands (
     Brand_ID     NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    name         VARCHAR2(50)   NOT NULL,
-    HQ_location  VARCHAR2(100)
+    name         VARCHAR2(50)   NOT NULL UNIQUE,
+    HQ_location  VARCHAR2(100) DEFAULT 'Unknown'
 );
+
 
 -- MODEL
 CREATE TABLE Model (
@@ -33,8 +34,8 @@ CREATE TABLE Model (
 CREATE TABLE Options (
     option_ID    NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     color        VARCHAR2(30),
-    transmission VARCHAR2(30)
-    engine_type  VARCHAR2(50)
+    engine_type  VARCHAR2(50),
+    transmission VARCHAR2(20)
 );
 
 -- SUPPLIER
@@ -121,4 +122,4 @@ CREATE TABLE Owns (
         REFERENCES Customer(customer_id)
 );
 
-
+SELECT table_name FROM user_tables;

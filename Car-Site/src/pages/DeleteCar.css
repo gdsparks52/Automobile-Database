@@ -1,0 +1,73 @@
+.deletecar {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.deletecar-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5;
+  padding: 2rem;
+}
+
+.deletecar-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease, border 0.3s ease;
+  max-width: 600px;
+  width: 100%;
+}
+
+.deletecar-box:hover {
+  box-shadow: 0 0 12px 2px #000E2F;
+  border: 1px solid #000E2F;
+}
+
+.deletecar-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #000E2F;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.deletecar-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.deletecar-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  color: #000E2F;
+  text-align: center;
+}
+
+.deletecar-form input {
+  background-color: #fff;
+  color: #000E2F;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.deletecar-btn {
+  padding: 0.75rem;
+  background-color: #000E2F;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.deletecar-btn:hover {
+  background-color: #f04040;
+}

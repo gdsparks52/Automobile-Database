@@ -1,0 +1,98 @@
+.login-page {
+  background-color: #ffffff; /* full page background white */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+.login-box {
+  background: #fff;
+  padding: 30px; /* slightly smaller padding */
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 320px; /* shrink width */
+  text-align: center;
+  transition: box-shadow 0.3s ease, border 0.3s ease;
+  border: 1px solid rgb(149, 149, 149);
+}
+
+
+.login-box:hover { /* Hover effect */
+  box-shadow: 0 0 12px 2px #000E2F;
+  border: 1px solid #000E2F;
+}
+
+.login-box h2 { /* Title */
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.login-box input { /* Input fields */
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  margin-bottom: 16px;
+  background-color: #b5b5b5;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.login-box input::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.login-box input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 14, 47, 0.4);
+}
+
+.login-box button { /* Login button */
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #000E2F;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-box button:hover {
+  background-color: #001a5c; /* hover shade */
+}
+
+.signup-text { /* Signup text */
+  margin-top: 20px;
+  font-size: 13px;
+  color: #555;
+}
+
+.signup-text a { /* Signup link */
+  color: #000E2F;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  color: #001a5c;
+  text-decoration: underline;
+}

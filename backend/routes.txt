@@ -1,0 +1,17 @@
+// API Routes:
+// GET    /api/brands
+// POST   /api/brands
+// PUT    /api/brands/hq
+// GET    /api/models
+// GET    /api/options
+// GET    /api/dealers
+// GET    /api/cars
+// POST   /api/cars
+// DELETE /api/cars/:vin
+// GET    /api/customers
+// GET    /api/users
+// GET    /api/sales
+// GET    /api/owns
+// GET    /api/engine-types
+// POST   /api/signup
+// POST   /api/login
